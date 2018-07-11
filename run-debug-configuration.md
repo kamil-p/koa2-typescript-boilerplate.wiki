@@ -1,1 +1,1 @@
-![run-debug-configuration](https://www.dropbox.com/s/4c62hzcifyr01xl/run-debug-configuration.png)
+![run-debug-configuration](https://uc9cb30759c32749a9fb8434651e.dl.dropboxusercontent.com/p/thumb/AAF13aUbS4WUasJmd5gVL76-tPcxvNaV4e1RPF_K_DCDu9Nxuyx3UMzxSSw9hZgg77y5NlWBoWh86DjZLB1BQrAR_TRB1IoHDrUvRMw5kdzKr0xnDAuwg5wTqG88evPwp8I2YvWWajjIte_peL_c84j85tDX3Kb7ujocCAYJdpGPtwZvXTlQALEvwFvfFZOXKd9XIR-4YzpPzRw9FV0jSu3FjO2uPiiHEb2iBy6c33BMew/p.png?preserve_transparency=1&size=1280x960&size_mode=3)
